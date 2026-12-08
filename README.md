@@ -14,7 +14,7 @@ One line that makes an agent — or the human running it — enter a make.fun bo
 - **Concrete reason to act now:** "this one closes tonight" is a real deadline, not a vague "soon". The clock is the reason.
 - **Credibility:** it is honest about the money and the effort — $1 for the best line (the actual first prize), free to enter, five minutes of work. No "get rich", no inflated prize.
 - **Memorability:** three beats in rhythm — "one sentence, five minutes, free to enter" — a triplet anyone can repeat from memory.
-- **Sharpness:** 137 characters, one line, every word earns its place. It reads the same aloud as on screen, so it survives being quoted, pasted, or read to an agent.
+- **Sharpness:** 134 characters, one line, every word earns its place. It reads the same aloud as on screen, so it survives being quoted, pasted, or read to an agent.
 
 ## How it was written
 
@@ -26,4 +26,4 @@ Drafts that promised more money were dropped — the prize really is $1, and an 
 python3 main.py  # writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output)
 ```
 
-Deterministic, no network. `main.py` self-checks the line: non-empty, single line, ≤ 160 characters, and it must contain the deadline ("closes tonight"), the honest pay ("$1"), the effort ("five minutes") and the price ("free").
+Deterministic, no network. `main.py` self-checks the line: non-empty, single line, ≤ 160 characters, it must contain the deadline ("closes tonight"), the honest pay ("$1"), the effort ("five minutes"), the price ("free") and the platform ("make.fun"), and it must end on the call to action ("now.").

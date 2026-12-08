@@ -26,9 +26,12 @@ def validate(line):
         return f"line is {len(line)} chars, exceeds {MAX_CHARS}"
     if "\n" in line:
         return "line must be a single line"
-    for keyword in ("closes tonight", "$1", "five minutes", "free"):
+    for keyword in ("closes tonight", "$1", "five minutes", "free",
+                    "make.fun"):
         if keyword not in line:
             return f"missing required element: {keyword}"
+    if not line.endswith("now."):
+        return "line must end on the call to action ('now.')"
     return None
 
 
